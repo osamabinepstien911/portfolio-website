@@ -266,6 +266,11 @@ input:active {
     overflow-y: scroll;
 }
 
+/* Slightly improve body-copy legibility without changing its font weight. */
+.site-page-content p {
+    text-shadow: 0 0 0.3px rgba(0, 0, 0, 0.55);
+}
+
 .router-link:visited {
     color: purple;
 }

@@ -13,9 +13,7 @@ const Experience: React.FC<ExperienceProps> = () => {
                 </div>
             </div>
             <div className="text-block">
-                <p>"My enemies are many, but equals are none."</p>
-                <br />
-                <p>— Napoleon</p>
+                <p>Still at the beginning. Not at the limit. Experience is yet to be written.</p>
             </div>
         </div>
     );
