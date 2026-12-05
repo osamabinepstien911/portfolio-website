@@ -51,7 +51,7 @@ const HelpPrompt: React.FC<HelpPromptProps> = () => {
         <motion.div
             variants={vars}
             animate={visible ? 'visible' : 'hide'}
-            style={styles.container}
+            style={styles.container as any}
         >
             <p>{helpText}</p>
             <div style={styles.blinkingContainer}>

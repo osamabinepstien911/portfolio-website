@@ -59,7 +59,7 @@ const InterfaceUI: React.FC<InterfaceUIProps> = ({}) => {
             initial="hide"
             variants={vars}
             animate={visible ? 'visible' : 'hide'}
-            style={styles.wrapper}
+            style={styles.wrapper as any}
             className="interface-wrapper"
             id="prevent-click"
         >
