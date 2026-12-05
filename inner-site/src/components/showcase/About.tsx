@@ -1,12 +1,20 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import profilePhoto from '../../assets/pictures/minhaj-profile.jpg';
 
 export interface AboutProps {}
 
 const About: React.FC<AboutProps> = () => {
     return (
         <div className="site-page-content">
-            <h1 style={{ marginLeft: -16 }}>Welcome</h1>
+            <div style={styles.welcomeRow}>
+                <h1 style={styles.welcomeTitle}>Welcome</h1>
+                <img
+                    src={profilePhoto}
+                    alt="MD Minhaj Uddin"
+                    style={styles.profilePhoto}
+                />
+            </div>
             <h3>I'm MD Minhaj Uddin</h3>
             <br />
             <div className="text-block">
@@ -67,6 +75,29 @@ const About: React.FC<AboutProps> = () => {
             </div>
         </div>
     );
+};
+
+const styles: {
+    welcomeRow: React.CSSProperties;
+    welcomeTitle: React.CSSProperties;
+    profilePhoto: React.CSSProperties;
+} = {
+    welcomeRow: {
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        paddingRight: 8,
+        marginBottom: 8,
+    },
+    welcomeTitle: {
+        marginLeft: -16,
+    },
+    profilePhoto: {
+        width: 88,
+        height: 118,
+        objectFit: 'cover',
+        flexShrink: 0,
+        marginLeft: 16,
+    },
 };
 
 export default About;
